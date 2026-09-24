@@ -1,0 +1,35 @@
+# Secrets and generated gateway state (also covered by reasoning_gateway/.gitignore)
+reasoning.env
+*.env
+.env.*
+**/config/users.txt
+**/config/Caddyfile
+bin/
+logs/
+*.log
+
+# Model weights and reference material: never commit
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.onnx
+models/
+*.pdf
+
+# KYC and chatbot data stay out of git
+kyc_llm/test_data/
+kyc_llm/logs/
+**/test_data/
+*.csv
+*.xlsx
+*.jsonl
+chatbot_state/
+chroma*/
+
+# OS / editors
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
