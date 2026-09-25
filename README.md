@@ -10,6 +10,10 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code%20%2B%20Codex-d97757?logo=anthropic)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 ## Overview
 
 A team wanted a *local* reasoning model for its internal knowledge-base chatbot, served from a shared AI PC on the office LAN. The catch: the same PC (AMD Ryzen, **RTX 5060 Ti 8 GB**, 32 GB RAM) already hosts a **KYC-analyst model** whose prompts, test data and routes must never mix with the chatbot's. Two 7B-class models don't fit in 8 GB of VRAM together, and raw Ollama has no authentication.
@@ -19,6 +23,20 @@ This repo holds the rules, the design guide and the scripts that make the setup 
 - **One model server, two named models, one active at a time** (`OLLAMA_MAX_LOADED_MODELS=1`, `ollama stop` to switch).
 - **Ollama stays on localhost**. Colleagues reach the reasoning model only through a Caddy reverse proxy with **per-user Basic auth**.
 - **Hard separation** between the KYC and chatbot folders, prompts, test data, logs and routes, written down in `AGENTS.md` so AI coding agents follow it too.
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+A team wanted a local reasoning model for its knowledge-base chatbot on a shared AI PC that already hosted a confidential KYC-analyst model. Two 7B models don't fit in 8 GB of VRAM together, and raw Ollama has no authentication.
+
+## 📈 Impact
+
+- Repeatable PowerShell automation replaces a hand-built setup: one model server, two named models, one active at a time.
+- Colleagues reach the model only through a Caddy gateway with per-user bcrypt credentials that can be revoked individually.
+- Hard separation of prompts, data, logs and routes between the two workloads, written into AGENTS.md so AI coding agents follow it too.
+
+`2 models on 8 GB` · `per-user auth` · `10 scripts verified`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -121,6 +139,14 @@ History was reconstructed from file modification times: the docs are dated 2026-
 ## License
 
 MIT, see [LICENSE](LICENSE). Model licences (Qwen, etc.) apply to the weights you pull, which are not distributed here.
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+
+**Related projects:** [Knowledge Base Assistant](https://github.com/Ark310/knowledge-base-assistant) · [BLNS: Sanctions Screening RAG](https://github.com/Ark310/blns-sanctions-screening-rag) · [Enhancement Spec Generator](https://github.com/Ark310/enhancement-spec-generator)
+<!-- showcase:footer:end -->
 
 ## Author
 
