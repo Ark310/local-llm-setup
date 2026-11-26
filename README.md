@@ -145,7 +145,7 @@ MIT, see [LICENSE](LICENSE). Model licences (Qwen, etc.) apply to the weights yo
 
 <p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
 
-**Related projects:** [Knowledge Base Assistant](https://github.com/Ark310/knowledge-base-assistant) · [BLNS: Sanctions Screening RAG](https://github.com/Ark310/blns-sanctions-screening-rag) · [Enhancement Spec Generator](https://github.com/Ark310/enhancement-spec-generator)
+**Related projects:** [Knowledge Base Assistant](https://github.com/Ark310/knowledge-base-assistant) · [BLNS: Sanctions Screening R&D](https://github.com/Ark310/blns-sanctions-screening-rag) · [Enhancement Spec Generator](https://github.com/Ark310/enhancement-spec-generator)
 <!-- showcase:footer:end -->
 
 ## Author
